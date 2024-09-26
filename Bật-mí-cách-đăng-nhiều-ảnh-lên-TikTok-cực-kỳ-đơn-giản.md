@@ -1,0 +1,2 @@
+Hiện nay, đăng nhiều ảnh lên TikTok đang được nhiều người lựa chọn vì dạng ảnh cuộn dễ “ăn” đề xuất hơn video ngắn. Vậy [cách đăng nhiều ảnh lên TikTok](https://miccreative.vn/cach-dang-nhieu-anh-len-tiktok/) như thế nào? Có những mẹo nào giúp dạng ảnh cuộn lên xu hướng? Cùng [MIC Creative](https://miccreative.vn/) tìm hiểu ngay sau đây nhé!
+https://miccreative.vn/cach-dang-nhieu-anh-len-tiktok/
