@@ -1,0 +1,1 @@
+Đã bao giờ bạn đăng video TikTok mà bị cắt xén, nội dung không hiển thị đầy đủ? Nguyên nhân có thể do kích thước video không đạt chuẩn. Cùng [MIC Creative](https://miccreative.vn/) khám phá về [kích thước video TikTok](https://miccreative.vn/kich-thuoc-video-tiktok/) chuẩn và cách chỉnh sửa trong bài viết sau! https://miccreative.vn/kich-thuoc-video-tiktok/
