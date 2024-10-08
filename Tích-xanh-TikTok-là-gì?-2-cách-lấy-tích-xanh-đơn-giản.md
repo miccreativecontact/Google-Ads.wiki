@@ -1,0 +1,2 @@
+TikTok đang "càn quét" toàn cầu, thu hút hàng tỷ người dùng. Bên cạnh việc bắt trend và trở nên viral, dấu tích xanh là niềm mơ ước của nhiều người. Hãy cùng [MIC Creative](https://miccreative.vn/) khám phá [tích xanh TikTok là gì](https://miccreative.vn/tich-xanh-tiktok-la-gi/), cách sở hữu nó và giải đáp những câu hỏi thường gặp!
+https://miccreative.vn/tich-xanh-tiktok-la-gi/
