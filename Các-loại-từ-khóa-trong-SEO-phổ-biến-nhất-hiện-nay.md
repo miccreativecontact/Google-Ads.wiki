@@ -1,0 +1,2 @@
+Trong SEO, từ khóa là yếu tố quyết định thứ hạng website trên Google. Tuy nhiên, không phải ai cũng hiểu rõ [các loại từ khóa trong SEO](https://miccreative.vn/cac-loai-tu-khoa-trong-seo/). Trong bài viết này, [MIC Creative](https://miccreative.vn/) sẽ giúp bạn khám phá và tận dụng chúng hiệu quả nhất!
+https://miccreative.vn/cac-loai-tu-khoa-trong-seo/
