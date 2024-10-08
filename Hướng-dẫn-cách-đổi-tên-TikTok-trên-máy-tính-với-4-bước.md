@@ -1,0 +1,2 @@
+TikTok là mạng xã hội video ngắn hot nhất hiện nay. Để tránh nhầm lẫn với các tài khoản giả mạo, hãy cùng [MIC Creative](https://miccreative.vn/) khám phá [cách đổi tên TikTok](https://miccreative.vn/cach-doi-ten-tiktok-tren-may-tinh/) trên máy tính mới nhất!
+https://miccreative.vn/cach-doi-ten-tiktok-tren-may-tinh/
