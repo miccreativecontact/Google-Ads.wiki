@@ -1,0 +1,2 @@
+Landing page không chỉ cần tối ưu để tăng chuyển đổi mà còn phải chuẩn SEO. Một landing page chuẩn SEO giúp xếp hạng cao trên Google, thu hút lượng truy cập lớn và cải thiện tỷ lệ chuyển đổi. [MIC Creative](https://miccreative.vn/) sẽ chia sẻ [14 cách tối ưu Landing Page chuẩn SEO](https://miccreative.vn/toi-uu-landing-page-chuan-seo/) trong bài viết này.
+https://miccreative.vn/toi-uu-landing-page-chuan-seo/
