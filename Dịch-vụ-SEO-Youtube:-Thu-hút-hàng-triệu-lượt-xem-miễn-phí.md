@@ -1,0 +1,2 @@
+YouTube không chỉ là nền tảng giải trí, mà còn là công cụ quảng cáo hiệu quả. Để nổi bật, SEO là chìa khóa giúp video của bạn lên top tìm kiếm trên YouTube và Google. [MIC Creative](https://miccreative.vn/) mang đến [dịch vụ SEO YouTube](https://miccreative.vn/dich-vu-seo-youtube/), giải pháp tối ưu để kênh của bạn dễ dàng đạt được điều đó.
+https://miccreative.vn/dich-vu-seo-youtube/
