@@ -1,0 +1,2 @@
+Google Shopping là một công cụ quảng cáo phổ biến, giúp nhà bán lẻ hiển thị sản phẩm ngay trên kết quả tìm kiếm. Vậy [chiến dịch mua sắm](https://miccreative.vn/chien-dich-mua-sam/) là gì và hoạt động thế nào? Hãy cùng [MIC Creative](https://miccreative.vn/) khám phá các kiến thức cơ bản trong bài viết này!
+https://miccreative.vn/chien-dich-mua-sam/
