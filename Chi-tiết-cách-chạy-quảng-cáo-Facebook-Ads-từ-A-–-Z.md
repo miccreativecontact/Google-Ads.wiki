@@ -1,0 +1,2 @@
+Facebook hiện là nền tảng không thể thiếu trong kinh doanh, và Facebook Ads là lựa chọn hàng đầu của các doanh nghiệp. [MIC Creative](https://miccreative.vn/) sẽ chia sẻ mọi thông tin và hướng dẫn chi tiết [cách chạy quảng cáo Facebook Ads](https://miccreative.vn/chay-quang-cao-facebook-ads/) hiệu quả trong bài viết này.
+https://miccreative.vn/chay-quang-cao-facebook-ads/
