@@ -1,0 +1,2 @@
+Facebook Ads, dù là nền tảng quảng cáo trực tuyến hàng đầu, vẫn thường gặp sự cố gây ảnh hưởng đến chiến dịch Marketing. Trong bài viết này, [MIC Creative](https://miccreative.vn/) sẽ tổng hợp 8 [lỗi chạy quảng cáo Facebook](https://miccreative.vn/loi-chay-quang-cao-facebook/) thường gặp, cũng như hướng dẫn bạn cách khắc phục các lỗi trên hiệu quả, nhanh chóng.
+https://miccreative.vn/loi-chay-quang-cao-facebook/
