@@ -1,0 +1,2 @@
+Ngân sách Facebook Ads là yếu tố quyết định hiệu quả chiến dịch. Làm sao để cài đặt và quản lý ngân sách tối ưu? Cùng [MIC Creative](https://miccreative.vn/) tìm hiểu ngay [cách cài đặt Facebook Ads](https://miccreative.vn/cach-dat-ngan-sach-facebook-ads/) ngân sách hiệu quả trong bài viết này!
+https://miccreative.vn/cach-dat-ngan-sach-facebook-ads/
