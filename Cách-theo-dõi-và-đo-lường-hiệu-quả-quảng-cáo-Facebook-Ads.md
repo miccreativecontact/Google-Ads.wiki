@@ -1,0 +1,2 @@
+Để chiến dịch Facebook Ads thực sự hiệu quả, theo dõi và đo lường là bước không thể thiếu. Vậy [cách theo dõi và đo lường hiệu quả quảng cáo Facebook Ads](https://miccreative.vn/do-luong-hieu-qua-quang-cao-facebook/) được thực hiện như thế nào? Hãy cùng tìm hiểu ngay với [MIC Creative](https://miccreative.vn/) trong bài viết này nhé!
+https://miccreative.vn/do-luong-hieu-qua-quang-cao-facebook/
