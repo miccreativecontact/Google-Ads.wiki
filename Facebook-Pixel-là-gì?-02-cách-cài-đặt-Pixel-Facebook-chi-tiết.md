@@ -1,0 +1,2 @@
+Facebook Pixel giúp bạn theo dõi hành vi người dùng trên website và đánh giá hiệu quả quảng cáo. Trong bài viết này, [MIC Creative](https://miccreative.vn/) sẽ giải thích chi tiết và hướng dẫn [cách cài đặt Facebook Pixel](https://miccreative.vn/cach-cai-dat-pixel-facebook/) để bạn tận dụng tối đa công cụ này.
+https://miccreative.vn/cach-cai-dat-pixel-facebook/
