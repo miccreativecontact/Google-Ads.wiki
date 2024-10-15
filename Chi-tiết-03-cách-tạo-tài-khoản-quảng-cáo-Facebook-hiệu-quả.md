@@ -1,0 +1,2 @@
+Để chạy quảng cáo trên Facebook, trước tiên bạn cần một tài khoản quảng cáo. Vậy Facebook Ads có bao nhiêu loại tài khoản? [Cách tạo tài khoản quảng cáo](https://miccreative.vn/cach-tao-tai-khoan-quang-cao-facebook/) ra sao? Hãy cùng [MIC Creative](https://miccreative.vn/) khám phá chi tiết trong bài viết này!
+ https://miccreative.vn/cach-tao-tai-khoan-quang-cao-facebook/
