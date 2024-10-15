@@ -1,0 +1,2 @@
+Khám phá Facebook Ads – công cụ giúp doanh nghiệp tiếp cận hàng tỷ người dùng toàn cầu hiệu quả. Vậy [Facebook Ads là gì](https://miccreative.vn/facebook-ads-la-gi/) và vì sao hệ thống quảng cáo này hoạt động xuất sắc? Hãy cùng [MIC Creative](https://miccreative.vn/) tìm hiểu chi tiết ngay!
+https://miccreative.vn/facebook-ads-la-gi/
