@@ -1,0 +1,3 @@
+
+Facebook là nền tảng lý tưởng để tiếp cận khách hàng tiềm năng toàn cầu. Tuy nhiên, để tiếp cận đúng đối tượng và tối ưu chiến dịch, bạn cần hiểu rõ các loại hình quảng cáo. Trong bài viết dưới đây, cùng [MIC Creative](https://miccreative.vn/) tìm hiểu [các loại hình quảng cáo trên Facebook](https://miccreative.vn/cac-loai-hinh-quang-cao-tren-facebook/) nhé!
+https://miccreative.vn/cac-loai-hinh-quang-cao-tren-facebook/
